@@ -1,0 +1,12 @@
+{
+  "title": "University-born startups in Algeria after Ministerial Decision 1275: PRISMA 2020 review data (ASJP, 2022-2026)",
+  "upload_type": "dataset",
+  "description": "<p>Data, code and coding sheets of a PRISMA 2020 systematic review of articles indexed in the Algerian Scientific Journal Platform (ASJP) on the Algerian university's role in startup creation after Ministerial Decision 1275 (publication dates 27 September 2022 to 17 December 2026).</p><p>Contents: 38 title search strings and their hits (1,338 records identified, 1,013 unique records screened), screening decisions with exclusion reasons, eligibility decisions for 181 full records, bibliographic metadata and coding of the 170 included studies (primary focus, design, respondents, sample size, objective outputs, barriers, discipline, reporting flags), the cross-tabulations reported in the article, the three figures, and Python scripts that rebuild every number. Abstracts are not redistributed; each record links to its ASJP page.</p><p>Companion to: Bousbia Laiche, R. (2026). University-born startups in Algeria after Ministerial Decision 1275: A PRISMA 2020 systematic review of ASJP articles (2022-2026). Manuscript submitted for publication.</p>",
+  "creators": [
+    {"name": "Bousbia Laiche, Rabia", "affiliation": "University of El Oued", "orcid": "0000-0002-0150-4310"}
+  ],
+  "keywords": ["startups", "university business incubators", "Ministerial Decision 1275", "systematic review", "PRISMA 2020", "ASJP", "Algeria", "entrepreneurial university", "المؤسسات الناشئة", "حاضنات الأعمال الجامعية"],
+  "license": "cc-by-4.0",
+  "language": "ara",
+  "access_right": "open"
+}

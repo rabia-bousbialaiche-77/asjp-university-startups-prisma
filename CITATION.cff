@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "University-born startups in Algeria after Ministerial Decision 1275: PRISMA 2020 review data (ASJP, 2022-2026)"
+type: dataset
+authors:
+  - family-names: "Bousbia Laiche"
+    given-names: "Rabia"
+    affiliation: "University of El Oued"
+    orcid: "https://orcid.org/0000-0002-0150-4310"
+    email: "rabia-bousbia.laiche@univ-eloued.dz"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: CC-BY-4.0
+repository-code: "https://github.com/rabia-bousbialaiche-77/asjp-university-startups-prisma"
+keywords:
+  - startups
+  - university business incubators
+  - Ministerial Decision 1275
+  - systematic review
+  - PRISMA 2020
+  - ASJP
+  - Algeria
+  - entrepreneurial university

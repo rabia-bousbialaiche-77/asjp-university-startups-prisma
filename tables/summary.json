@@ -1,0 +1,58 @@
+{
+  "studies": 170,
+  "journals": 109,
+  "journals_with_one_study": 70,
+  "by_year": {
+    "2022": 4,
+    "2023": 23,
+    "2024": 49,
+    "2025": 48,
+    "2026": 46
+  },
+  "by_focus_pct": {
+    "INC": 45.3,
+    "EDU": 18.8,
+    "INT": 12.9,
+    "UNI": 8.2,
+    "POL": 6.5,
+    "TEC": 3.5,
+    "FIN": 3.5,
+    "BAR": 1.2
+  },
+  "by_design_pct": {
+    "D": 29.4,
+    "S": 27.6,
+    "C": 22.4,
+    "M": 13.5,
+    "X": 4.1,
+    "Q": 2.9
+  },
+  "descriptive_pct": 79.4,
+  "analytical_share_by_year_pct": {
+    "2022": 25.0,
+    "2023": 8.7,
+    "2024": 18.4,
+    "2025": 22.9,
+    "2026": 26.1
+  },
+  "primary_data_studies": 82,
+  "objective_outputs": 6,
+  "barriers": {
+    "barrier_financing": 13,
+    "barrier_skills": 7,
+    "barrier_institutional": 5,
+    "barrier_awareness": 3,
+    "barrier_faculty": 3
+  },
+  "non_economics_discipline": 22,
+  "sample_size": {
+    "count": 38.0,
+    "mean": 108.1,
+    "std": 134.1,
+    "min": 6.0,
+    "25%": 40.5,
+    "50%": 66.5,
+    "75%": 106.8,
+    "max": 662.0
+  }
+}

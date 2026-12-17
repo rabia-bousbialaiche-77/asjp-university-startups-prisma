@@ -1,0 +1,22 @@
+{
+  "search_strings_run": 38,
+  "search_strings_with_hits": 33,
+  "records_identified": 1338,
+  "duplicates_removed": 325,
+  "records_screened": 1013,
+  "excluded_title_abstract": 832,
+  "excluded_title_abstract_by_reason": {
+    "outside the university context": 664,
+    "university context without a link to startups / Decision 1275": 140,
+    "non-Algerian context": 28
+  },
+  "full_records_assessed": 181,
+  "excluded_full_record": 11,
+  "excluded_full_record_by_reason": {
+    "Algerian or university context not explicit": 5,
+    "incubator not a university incubator": 3,
+    "duplicate report": 2,
+    "secondary study (bibliometric analysis) - discussed, not synthesised": 1
+  },
+  "studies_included": 170
+}
