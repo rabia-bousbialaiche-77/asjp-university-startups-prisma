@@ -1,5 +1,7 @@
 # University-born startups in Algeria after Ministerial Decision 1275: PRISMA 2020 review data (ASJP, 2022–2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25320649.svg)](https://doi.org/10.5281/zenodo.25320649)
+
 Data, code and coding sheets of the systematic review:
 
 > Bousbia Laiche, R. (2026). *الجامعة الجزائرية وإنشاء المؤسسات الناشئة بعد القرار الوزاري 1275: مراجعة منهجية وفق بروتوكول PRISMA 2020 لمقالات المنصة الجزائرية للمجلات العلمية ASJP (2022–2026)* [University-born startups in Algeria after Ministerial Decision 1275: A PRISMA 2020 systematic review of articles indexed in the Algerian Scientific Journal Platform (2022–2026)]. Manuscript submitted for publication.
@@ -66,7 +68,9 @@ Data and documentation: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/
 
 ## How to cite
 
-Please cite the dataset through its Zenodo DOI (see the badge or `CITATION.cff`) and the article above.
+Bousbia Laiche, R. (2026). *University-born startups in Algeria after Ministerial Decision 1275: PRISMA 2020 review data (ASJP, 2022–2026)* (Version v1.0.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25320649
+
+The concept DOI https://doi.org/10.5281/zenodo.25320648 always resolves to the latest version.
 
 ---
 
